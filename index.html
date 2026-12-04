@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Pragathi.L</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Pragathi.L</div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Resume</a></li>
+                <li><a href="biodata.html">Bio-Data</a></li>
+                <li><button id="theme-toggle" class="btn-outline">Dark Mode</button></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="profile-header">
+            <h1>Pragathi.L</h1>
+            <p class="subtitle">Computer Science Undergraduate &amp; Full-Stack Developer</p>
+        </section>
+
+        <section class="card">
+            <h2>Career Objective</h2>
+            <p>Seeking a software engineering role to build scalable web applications and distributed systems using modern web technologies and machine learning pipelines.</p>
+        </section>
+
+        <section class="card">
+            <h2>Education</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Qualification</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                        <th>Score / CGPA</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>B.E. in Computer Science &amp; Engineering</td>
+                        <td>Coorg Institute of Technology</td>
+                        <td>2025-26</td>
+                        <td>8.9 CGPA</td>
+                    </tr>
+                    <tr>
+                        <td>Class XII (Senior Secondary)</td>
+                        <td>National Public School</td>
+                        <td>2023</td>
+                        <td>92.4%</td>
+                    </tr>
+                    <tr>
+                        <td>Class X (Secondary)</td>
+                        <td>National Public School</td>
+                        <td>2021</td>
+                        <td>94.0%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <div class="section-header">
+                <h2>Technical Skills</h2>
+                <button class="toggle-btn" data-target="#skills-list">Hide</button>
+            </div>
+            <ul id="skills-list" class="skills-grid">
+                <li><strong>Languages:</strong> Python, JavaScript (ES6+), PHP, C++, SQL</li>
+                <li><strong>Frontend:</strong> HTML5, CSS3, jQuery, React</li>
+                <li><strong>Backend &amp; Tools:</strong> Node.js, Apache, Git, Docker, Linux</li>
+                <li><strong>Databases:</strong> MySQL, PostgreSQL, FAISS</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>Key Projects</h2>
+            <div class="project-item">
+                <h3>Multi-Source RAG Document Assistant</h3>
+                <p>Built a semantic retrieval pipeline using Python, LangChain, and FAISS to index PDFs and web pages with sub-second query latency.</p>
+            </div>
+            <div class="project-item">
+                <h3>Online Student Registration Portal</h3>
+                <p>Engineered a form validation and processing portal utilizing HTML5, jQuery, and PHP with server-side sanitization.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Pragathi.L. Built for Web Technology Lab (2025-26).</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
